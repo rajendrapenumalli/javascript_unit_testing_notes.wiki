@@ -28,3 +28,4 @@ $ npm install chai
 1. www.mochajs.org
 2. www.chaijs.com
 2. nodejs in 3 hours:  https://www.youtube.com/watch?v=RLtyhwFtXQA
+4. https://www.youtube.com/playlist?list=PL4cUxeGkcC9gcy9lrvMJ75z9maRw4byYp
