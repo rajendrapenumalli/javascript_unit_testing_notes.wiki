@@ -25,6 +25,7 @@ $ npm install chai
 
 
 ### References:
+1. https://academind.com/learn/javascript/javascript-testing-introduction/
 1. Intro To JavaScript Unit Testing With Mocha JS & Chai: https://www.youtube.com/watch?v=MLTRHc5dk6s
 1. www.mochajs.org
 2. www.chaijs.com
