@@ -1,6 +1,6 @@
 ## Javascript Unit Testing Frameworks
 * **Mocha** : Test framework for javascript and nodejs
-* **chai**  : Assertion Library
+* **Chai**  : Assertion Library
 
 ### Editors
 * Visual Studio Code
@@ -11,8 +11,8 @@
 $ node --version
 
 #### If not then 
-* navigate to www.nodejs.org/en
-* install latest stable version (LTS)
+* Navigate to www.nodejs.org/en
+* Install latest stable version (LTS)
 * Use OS specific installer
 
 ### Chai Installation:
