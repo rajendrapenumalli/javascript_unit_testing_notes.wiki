@@ -2,6 +2,10 @@
 * **Mocha** : Test framework for javascript and nodejs
 * **chai**  : Assertion Library
 
+### Editors
+* Visual Studio Code
+* Atom
+
 ### Prerequisites: install node js
 #### Check if nodejs s already installed? 
 $ node --version
