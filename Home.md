@@ -33,3 +33,4 @@ $ npm install chai
 2. nodejs in 3 hours:  https://www.youtube.com/watch?v=RLtyhwFtXQA
 4. https://www.youtube.com/playlist?list=PL4cUxeGkcC9gcy9lrvMJ75z9maRw4byYp
 5. code-coverage-with-mocha: https://stackoverflow.com/questions/16633246/code-coverage-with-mocha
+6. https://yuriburger.net/2017/12/11/better-together-sonarqube-typescript-and-code-coverage/
