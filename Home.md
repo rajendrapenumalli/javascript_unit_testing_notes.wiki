@@ -2,6 +2,18 @@
 * **Mocha** : Test framework for javascript and nodejs
 * **chai**  : Assertion Library
 
+### Prerequisites: install node js
+#### Check if nodejs s already installed? 
+$ node --version
+
+#### If not then 
+* navigate to www.nodejs.org/en
+* install latest stable version (LTS)
+* Use OS specific installer
+
+### Chai Installation:
+$ npm install chai
+
 
 
 ### Sample Project:
@@ -10,3 +22,5 @@
 
 ### References:
 1. www.mochajs.org
+2. www.chaijs.com
+2. nodejs in 3 hours:  https://www.youtube.com/watch?v=RLtyhwFtXQA
