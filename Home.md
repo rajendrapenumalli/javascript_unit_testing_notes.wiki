@@ -3,12 +3,17 @@
 * **Chai**  : Assertion Library
 * **isthanbul**  : Library for js unit code coverage
 
-* **Enzyme**     : assert, manipulate, and traverse React components (From Airbnb)
+* **Enzyme**     : 
+  * To Assert, manipulate, and traverse React components (From Airbnb)
+  * To render React components and to retrieve specific nodes(you need to focus on Enzyme API)
+  * Refer: https://dzone.com/articles/unit-testing-in-reactjs-using-jest-and-enzyme
 * **Jest**     :   
   * offers a set of matchers which makes assertions easy to read 
   * allows us to create mock functions with zero configuration (From Facebook).              
   * offers “snapshot testing” to verify the component rendering result.
-* **Cinnon**     :   
+  * 
+* **Sinon**     :  Mocking fromework 
+
 ### Editors`
 * Visual Studio Code
 * Atom
@@ -25,6 +30,18 @@ $ node --version
 ### Chai Installation:
 $ npm install chai
 
+
+### Keywords:
+1. Stroty Book
+2. Babel
+3. Jest
+4. snapshot testing
+5. Shallow Rendering
+6. Full Rendering
+7. Static Rendering
+8. DOM
+9. Visual Unit Test for React : refer: https://dzone.com/articles/building-a-visual-unit-test-for-react
+10. 
 
 
 ### Sample Project:
