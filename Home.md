@@ -3,7 +3,15 @@
 * **Chai**  : Assertion Library
 * **isthanbul**  : Library for js unit code coverage
 
-### Editors
+* **Enzyme**     : assert, manipulate, and traverse React components (From Airbnb)
+* **Jest**     :   
+  * offers a set of matchers which makes assertions easy to read and allows us to create mock functions with zero configuration (From Facebook).              
+  * offers “snapshot testing” to verify the component rendering result.
+
+
+Enzyme is also an open-source testing framework which is maintained by Airbnb. It is easier to assert, manipulate, and traverse React components in Enzyme.
+
+### Editors`
 * Visual Studio Code
 * Atom
 
