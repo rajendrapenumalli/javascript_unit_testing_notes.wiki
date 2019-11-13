@@ -8,7 +8,7 @@
   * offers a set of matchers which makes assertions easy to read 
   * allows us to create mock functions with zero configuration (From Facebook).              
   * offers “snapshot testing” to verify the component rendering result.
-
+* **Cinnon**     :   
 ### Editors`
 * Visual Studio Code
 * Atom
@@ -43,3 +43,4 @@ $ npm install chai
 7. https://yuriburger.net/2018/06/18/improving-angular-style-and-code-quality/
 8. https://blog.jpalardy.com/posts/mocha-and-istanbul-in-5-minute/
 9. When should-i-be-writing-snapshot-tests https://medium.com/javascript-in-plain-english/should-i-be-writing-snapshot-tests-47da13a62085
+10. https://medium.com/javascript-scene/unit-testing-react-components-aeda9a44aae2
