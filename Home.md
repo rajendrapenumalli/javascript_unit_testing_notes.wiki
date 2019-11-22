@@ -48,6 +48,7 @@ $ npm install chai
 10. ES5
 11. ES6
 12. Trans-piling/Compiling
+13. Compiling via Gradle task
 
 ### Testing types
 * Structural
