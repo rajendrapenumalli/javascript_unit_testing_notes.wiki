@@ -51,6 +51,7 @@ $ npm install chai
 13. Compiling via Gradle task
 
 #### Solid Learning Path
+* https://reactjs.org/docs/glossary.html
 * Understand JS Basics
 * Create Sample react application from scratch
 * Write a Test for the same
