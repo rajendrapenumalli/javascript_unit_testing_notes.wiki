@@ -52,7 +52,7 @@ $ npm install chai
 
 #### Solid Learning Path
 * Understand JS Basics
-* Crete Sample react application from scratch
+* Create Sample react application from scratch
 * Write a Test for the same
 
 
