@@ -32,7 +32,9 @@ $ npm install chai
 
 
 ### Keywords:
-1. Stroty Book
+1. npm
+1. Story Book
+1. Story
 2. Babel
 3. Jest
 4. snapshot testing
@@ -41,7 +43,13 @@ $ npm install chai
 7. Static Rendering
 8. DOM
 9. Visual Unit Test for React : refer: https://dzone.com/articles/building-a-visual-unit-test-for-react
-10. 
+10. ES5
+11. ES6
+
+
+
+
+
 
 
 ### Sample Project:
