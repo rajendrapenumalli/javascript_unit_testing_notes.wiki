@@ -13,7 +13,7 @@
   * offers a set of matchers which makes assertions easy to read 
   * allows us to create mock functions with zero configuration (From Facebook).              
   * offers “snapshot testing” to verify the component rendering result.
-  * 
+  
 * **Sinon**     :  Mocking fromework 
 
 ### Editors`
