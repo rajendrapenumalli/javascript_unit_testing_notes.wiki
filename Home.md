@@ -50,6 +50,12 @@ $ npm install chai
 12. Trans-piling/Compiling
 13. Compiling via Gradle task
 
+#### Solid Learning Path
+* Understand JS Basics
+* Crete Sample react application from scratch
+* Write a Test for the same
+
+
 ### Testing types
 * Structural
 * 
