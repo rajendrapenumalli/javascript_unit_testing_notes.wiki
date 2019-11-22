@@ -1,4 +1,6 @@
 ## Javascript Unit Testing Frameworks
+### React Punch Line:  A JavaScript library for building user interfaces
+
 * **Mocha** : Test framework for javascript and nodejs
 * **Chai**  : Assertion Library
 * **isthanbul**  : Library for js unit code coverage
@@ -45,8 +47,11 @@ $ npm install chai
 9. Visual Unit Test for React : refer: https://dzone.com/articles/building-a-visual-unit-test-for-react
 10. ES5
 11. ES6
+12. Trans-piling/Compiling
 
-
+### Testing types
+* Structural
+* 
 
 
 
