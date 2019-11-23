@@ -11,4 +11,5 @@
 
 
 ### References
-https://docs.npmjs.com/files/package.json#dependencies
+* https://docs.npmjs.com/files/package.json#dependencies
+* https://requirejs.org/docs/api.html#jsfiles
