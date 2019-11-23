@@ -33,24 +33,26 @@ $ node --version
 $ npm install chai
 
 
-### Keywords:
+### Keys items and concepts:
 1. npm
 1. React :  A JavaScript library for building user interfaces
 1. Redux :  a JavaScript library developed for maintaining application states
+1. Webpack: is a famous JavaScript module bundler.
+1. Babel : is a JavaScript compiler next generation JavaScript, today!!!
+1. Jest
 1. Story Book
 1. Story
-2. Babel
-3. Jest
 4. snapshot testing
 5. Shallow Rendering
 6. Full Rendering
 7. Static Rendering
 8. DOM
+8. VDOM
 9. Visual Unit Test for React : refer: https://dzone.com/articles/building-a-visual-unit-test-for-react
 10. ES5
 11. ES6
 12. Trans-piling/Compiling
-13. Compiling via Gradle task
+13. Compiling via Gradle
 
 
 #### Solid Learning Path
