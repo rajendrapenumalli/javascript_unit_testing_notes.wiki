@@ -8,3 +8,7 @@
 * npm-uninstall
 
 ### package.json
+
+
+### References
+https://docs.npmjs.com/files/package.json#dependencies
