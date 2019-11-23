@@ -1,5 +1,5 @@
 ## Javascript Unit Testing Frameworks
-### React Punch Line:  A JavaScript library for building user interfaces
+
 
 * **Mocha** : Test framework for javascript and nodejs
 * **Chai**  : Assertion Library
@@ -35,6 +35,8 @@ $ npm install chai
 
 ### Keywords:
 1. npm
+1. React :  A JavaScript library for building user interfaces
+1. Redux :  a JavaScript library developed for maintaining application states
 1. Story Book
 1. Story
 2. Babel
@@ -50,9 +52,10 @@ $ npm install chai
 12. Trans-piling/Compiling
 13. Compiling via Gradle task
 
+
 #### Solid Learning Path
 * https://reactjs.org/docs/glossary.html
-* Understand JS Basics
+* Understand JS Basics`
 * Create Sample react application from scratch
 * Write a Test for the same
 
