@@ -56,6 +56,8 @@ $ npm install chai
 12. Trans-piling/Compiling
 13. Compiling via Gradle
 1. SPA Single Page Applications
+1. Stateless component
+1. Statelfull component
 
 
 #### Solid Learning Path
