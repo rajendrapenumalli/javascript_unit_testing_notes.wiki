@@ -35,7 +35,9 @@ $ npm install chai
 
 ### Keys items and concepts:
 1. npm
-1. React :  A JavaScript library for building user interfaces
+1. Node.js : a JavaScript runtime built on Chrome’s V8 JavaScript engine. 
+    Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.
+1. React :  a JavaScript library for building user interfaces
 1. Redux :  a JavaScript library developed for maintaining application states
 1. Webpack: is a famous JavaScript module bundler.
 1. Babel : is a JavaScript compiler next generation JavaScript, today!!!
