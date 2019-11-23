@@ -87,6 +87,9 @@ $ npm install chai
 
 ### Cheat Sheets
 * https://devhints.io/react
+* https://devhints.io/es6
+* https://devhints.io/enzyme
+* https://devhints.io/enzyme@2
 * https://devhints.io/redux
 
 
