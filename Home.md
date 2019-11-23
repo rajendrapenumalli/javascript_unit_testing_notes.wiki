@@ -55,6 +55,7 @@ $ npm install chai
 11. ES6
 12. Trans-piling/Compiling
 13. Compiling via Gradle
+1. SPA Single Page Applications
 
 
 #### Solid Learning Path
