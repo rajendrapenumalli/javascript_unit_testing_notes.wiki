@@ -34,7 +34,7 @@ $ npm install chai
 
 
 ### Keys items and concepts:
-1. npm
+1. npm :   Npm is a package manager through which one can install various packages ( modules ) needed for web development. It’s a CLI tool which gives access to it’s online repository which contains thousands of open-source Node.js projects.
 1. Node.js : a JavaScript runtime built on Chrome’s V8 JavaScript engine. 
     Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.
 1. React :  a JavaScript library for building user interfaces
