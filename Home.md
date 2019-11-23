@@ -42,7 +42,7 @@ $ npm install chai
 1. Jest
 1. Story Book
 1. Story
-4. snapshot testing
+4. Snapshot testing
 5. Shallow Rendering
 6. Full Rendering
 7. Static Rendering
