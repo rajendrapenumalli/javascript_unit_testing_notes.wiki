@@ -2,7 +2,6 @@
 * npm-init
 * npm-version
 * npm-config
-* npm-config
 * npm-help
 * npm-install
 * npm-publish
