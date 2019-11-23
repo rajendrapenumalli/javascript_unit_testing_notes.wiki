@@ -85,6 +85,11 @@ $ npm install chai
 * https://www.youtube.com/redirect?event=video_description&v=MLTRHc5dk6s&redir_token=eXZ8u7cdV5IwnZMkj8DEUwrqAhF8MTU2NzgyNzk1OUAxNTY3NzQxNTU5&q=http%3A%2F%2Ftraversymedia.com%2Fdownloads%2Fmochatest.zip
 
 
+### Cheat Sheets
+* https://devhints.io/react
+* https://devhints.io/redux
+
+
 ### References:
 1. https://academind.com/learn/javascript/javascript-testing-introduction/
 1. Intro To JavaScript Unit Testing With Mocha JS & Chai: https://www.youtube.com/watch?v=MLTRHc5dk6s
