@@ -17,12 +17,17 @@
     * offers a set of matchers which makes assertions easy to read 
     * allows us to create mock functions with zero configuration (From Facebook).              
     * offers “snapshot testing” to verify the component rendering result.
+
+***
   
 * **Enzyme** and **Jest**
     * Both Jest and Enzyme are specifically designed to test React applications, Jest can be used with any other Javascript app but Enzyme only works with React.
     * Jest can be used without Enzyme to render components and test with snapshots, Enzyme simply adds additional functionality.
     * **_Enzyme can be used without Jest, however Enzyme must be paired with another test runner if Jest is not used_**
+    * Jest as the test runner, assertion library, and mocking library
+    * Enzyme to provide additional testing utilities to interact with elements
 
+***
 
 * **Sinon**     :  Mocking Framework 
 
