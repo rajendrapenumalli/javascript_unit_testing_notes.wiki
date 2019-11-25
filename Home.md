@@ -77,7 +77,10 @@ $ npm install chai
 1. Redering
    * In browser
    * Headless rendering using via jsdom 
-
+1. Events (DOM Events)
+   * click
+   * change
+   * keydown
 
 #### Solid Learning Path
 * https://reactjs.org/docs/glossary.html
