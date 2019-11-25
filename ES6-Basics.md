@@ -1,6 +1,18 @@
 ### ES6 Basics
 
+
+
 #### Arrow Functions
+
+##### 
+
+```
+function calcSquare(n) {
+   let result = n ** 2;
+   return result;
+}
+```
+
 * Boilerplate code to remember for an arrow function:
 ```
   const functionName = () => {};
@@ -11,15 +23,15 @@
       ```
    1. If your function has one parameter, remove the parentheses.
       ```
-          const squareNumber = (n) => { return(n*n) };
+          const calcSquare = (n) => { return(n**2) };
 
-          const squareNumber = n => { return(n*n) };
+          const calcSquare = n => { return(n**2) };
 
       ```
    1. If your function has one statement in the body, remove the curly braces and do not bother with the return keyword.
 
        ```
-         const squareNumber = n => { (n*n) };
+         const calcSquare = n => { (n**2) };
       ```
 
 
