@@ -5,14 +5,17 @@
 * **Chai**  : Assertion Library
 * **isthanbul**  : Library for js unit code coverage
 
-* **Enzyme**     : 
+* **Enzyme**     : (created by Airbnb)
+  * Enzyme works with only react 
   * To Assert, manipulate, and traverse React components (From Airbnb)
   * To render React components and to retrieve specific nodes(you need to focus on Enzyme API)
   * Refer: https://dzone.com/articles/unit-testing-in-reactjs-using-jest-and-enzyme
-* **Jest**     :   
-  * offers a set of matchers which makes assertions easy to read 
-  * allows us to create mock functions with zero configuration (From Facebook).              
-  * offers “snapshot testing” to verify the component rendering result.
+* **Jest**     : (used by Facebook ) 
+  * Jest acts as a **test runner**, **assertion library**, and **mocking library**.
+    * Jest is designed in a generic way to work with any from framework including react..) 
+    * offers a set of matchers which makes assertions easy to read 
+    * allows us to create mock functions with zero configuration (From Facebook).              
+    * offers “snapshot testing” to verify the component rendering result.
   
 * **Sinon**     :  Mocking fromework 
 
