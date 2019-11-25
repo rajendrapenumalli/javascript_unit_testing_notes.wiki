@@ -6,10 +6,11 @@
 * **isthanbul**  : Library for js unit code coverage
 
 * **Enzyme**     : (created by Airbnb)
-  * Enzyme works with only react 
-  * To Assert, manipulate, and traverse React components (From Airbnb)
-  * To render React components and to retrieve specific nodes(you need to focus on Enzyme API)
-  * Refer: https://dzone.com/articles/unit-testing-in-reactjs-using-jest-and-enzyme
+  * Enzyme is a **_JavaScript Testing utility_** for React that makes it easier to **_assert, manipulate, and traverse_** your React Components’ output.
+    * Enzyme works with only react 
+    * To Assert, manipulate, and traverse React components (From Airbnb)
+    * To render React components and to retrieve specific nodes(you need to focus on Enzyme API)
+    * Refer: https://dzone.com/articles/unit-testing-in-reactjs-using-jest-and-enzyme
 * **Jest**     : (used by Facebook ) 
   * Jest acts as a **test runner**, **assertion library**, and **mocking library**.
     * Jest is designed in a generic way to work with any from framework including react..) 
@@ -17,7 +18,13 @@
     * allows us to create mock functions with zero configuration (From Facebook).              
     * offers “snapshot testing” to verify the component rendering result.
   
-* **Sinon**     :  Mocking fromework 
+* **Enzyme** and **Jest**
+    * Both Jest and Enzyme are specifically designed to test React applications, Jest can be used with any other Javascript app but Enzyme only works with React.
+    * Jest can be used without Enzyme to render components and test with snapshots, Enzyme simply adds additional functionality.
+    * **_Enzyme can be used without Jest, however Enzyme must be paired with another test runner if Jest is not used_**
+
+
+* **Sinon**     :  Mocking Framework 
 
 ### Editors`
 * Visual Studio Code
