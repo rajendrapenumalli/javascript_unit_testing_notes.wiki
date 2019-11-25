@@ -21,3 +21,7 @@
        ```
          const squareNumber = n => { (n*n) };
       ```
+
+
+#### References:
+1. https://medium.com/better-programming/learning-javascript-arrow-functions-36cce13351c2
