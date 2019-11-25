@@ -5,7 +5,7 @@
 #### Arrow Functions
 
 ##### 
-
+### ES5 Sample 
 ```
 function calcSquare(n) {
    let result = n ** 2;
