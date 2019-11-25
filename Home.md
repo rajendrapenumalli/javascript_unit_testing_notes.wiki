@@ -74,6 +74,9 @@ $ npm install chai
 1. SPA Single Page Applications
 1. Stateless component
 1. Statelfull component
+1. Redering
+   * In browser
+   * Headless rendering using via jsdom 
 
 
 #### Solid Learning Path
