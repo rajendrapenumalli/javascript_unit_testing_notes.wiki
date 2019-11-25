@@ -10,6 +10,7 @@
     * Enzyme works with only react 
     * To Assert, manipulate, and traverse React components (From Airbnb)
     * To render React components and to retrieve specific nodes(you need to focus on Enzyme API)
+    * Enzyme helps to simulate user interaction with a component 
     * Refer: https://dzone.com/articles/unit-testing-in-reactjs-using-jest-and-enzyme
 * **Jest**     : (used by Facebook ) 
   * Jest acts as a **test runner**, **assertion library**, and **mocking library**.
