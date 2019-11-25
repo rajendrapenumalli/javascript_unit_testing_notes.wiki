@@ -1,5 +1,7 @@
 ### ES6 Basics
-* Boilerplate code to remember for arrow function:
+
+#### Arrow Functions
+* Boilerplate code to remember for an arrow function:
 ```
   const functionName = () => {};
 ```
