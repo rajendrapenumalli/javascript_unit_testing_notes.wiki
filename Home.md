@@ -81,7 +81,7 @@ $ npm install chai
    * click
    * change
    * keydown
-
+1. Higher-Order Components: (or HOCs) in React are functions that take a component and return a new component, enhancing the original in some way
 #### Solid Learning Path
 * https://reactjs.org/docs/glossary.html
 * Understand JS Basics`
