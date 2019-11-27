@@ -1,12 +1,37 @@
 ### ES6 Basics
-1. var,const,let keywords
+1. var,const,let keywords and Variable scopes
 2. Arrow functions
 
+#### 1. var,const,let keywords
+* var: legacy way to create variables in JavaScript
+    * function scoped
+    * undefined when accessing a variable before it's declared
+
+* let: new way to create variables in JavaScript (ES6)
+    * block scoped
+    * ReferenceError when accessing a variable before it's declared
+
+* const:new way to create variables in JavaScript (ES6)
+    * block scoped
+    * ReferenceError when accessing a variable before it's declared
+  can't be reassigned
+```
+var declaration;
+console.log(declaration); // undefined
+declaration = 'This is an initialization';
 
 
-#### Arrow Functions
+let declaration;
+console.log(declaration); // undefined
+declaration = 'This is an initialization';
 
-##### 
+
+const constnat="define Constant Value"; // Declaration and initialization must happen in same time and remains constant throught out the project thereafter
+console.log(constnat); 
+```
+
+#### 2. Arrow Functions
+
 ###### ES5 Sample function to convert into ES6 
 ```
 function calcSquare(n) {
