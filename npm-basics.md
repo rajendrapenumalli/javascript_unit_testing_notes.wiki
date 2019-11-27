@@ -1,3 +1,10 @@
+#### Basics:
+* npm is is _**node package manager**_
+* node ships with reliable package register
+* npm is a largest collection of free and reusable code
+* Using **npm cli** we can install any available package use.
+* node has reliable module dependency manager (called as '_**commonJS**_' : it is 'require' function combined with wuth the module object)  
+
 ### npm basic commands
 * npm-init
 * npm-version
