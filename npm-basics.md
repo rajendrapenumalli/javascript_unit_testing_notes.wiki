@@ -3,7 +3,15 @@
 * node ships with reliable package register
 * npm is a largest collection of free and reusable code
 * Using **npm cli** we can install any available package use.
-* node has reliable module dependency manager (called as '_**commonJS**_' : it is 'require' function combined with wuth the module object)  
+* node has reliable module dependency manager (called as '_**commonJS**_' : it is 'require' function combined with with the module object)
+* So basically node helps us to:
+   * Use Existing tools
+   * Manage dependencies
+   * Package 
+   * Distribute    
+* Node is designed or wrapped around **V8 Java Script Engine** (which is heart of chrome)
+
+
 
 ### npm basic commands
 * npm-init
