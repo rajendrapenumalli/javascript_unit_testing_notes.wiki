@@ -1,4 +1,6 @@
 ### ES6 Basics
+1. var,const,let keywords
+2. Arrow functions
 
 
 
