@@ -10,7 +10,10 @@
    * Package 
    * Distribute    
 * Node is designed or wrapped around **V8 Java Script Engine** (which is heart of chrome)
-
+#### before starting hands on on node check for following comamnds:
+#### npm
+#### npx
+#### nvm
 
 
 ### npm basic commands
