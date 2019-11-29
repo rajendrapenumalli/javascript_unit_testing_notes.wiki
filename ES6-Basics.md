@@ -2,6 +2,11 @@
 1. var,const,let keywords and Variable scopes
 2. Arrow functions
 
+#### Scopes in Java Script
+    1. Global
+    2. Function
+    3. Block Scope 
+
 #### 1. var,const,let keywords
 * var: legacy way to create variables in JavaScript
     * function scoped
