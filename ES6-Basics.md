@@ -1,6 +1,7 @@
 ### ES6 Basics
 1. var,const,let keywords and Variable scopes
 2. Arrow functions
+3. Promises
 
 #### Scopes in Java Script
     1. Global
@@ -64,8 +65,18 @@ function calcSquare(n) {
 
        ```
          const calcSquare = n => { (n**2) };
+
       ```
 
+***
+
+
+3. Promises
+* The Promise object represents the eventual completion (or failure) of an asynchronous operation, and its resulting value.
+* **syntax**
+  ```
+  new Promise(executor);
+  ```
 
 #### References:
 1. https://medium.com/better-programming/learning-javascript-arrow-functions-36cce13351c2
