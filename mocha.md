@@ -13,6 +13,7 @@ npm install mocha
 npm install chai
 ```
 ### Edit and add following content to  module.test.js file
+##### Using normal testsuite/testcase function 
 ```
 var assert = require('assert');
 describe('Project Descript',function(){
@@ -39,6 +40,36 @@ describe("1-Test Suite Description",function(){
 
 });
 ```
+
+##### Using arrow testsuite/testcase function 
+
+```
+var assert = require('assert');
+describe('Project Description',() =>{
+describe("1-Test Suite Description",() =>{
+
+    it('1-testcase description',()=> {
+        assert.equal(1,1);        
+    })
+
+    it('2-testcase description',()=>{
+        assert.equal(1,1);        
+    })
+
+
+    it('3-testcase description',()=>{
+        assert.equal(1,1);        
+    })
+
+
+    it('4-testcase description',()=>{
+        assert.equal(1,1);        
+    })
+
+});
+
+});
+```
 ### Run test using following command
 ```
 npm test
@@ -49,7 +80,7 @@ rajendra@1234:~/Desktop/testproject/test$ npm test
 
 > testproject@1.0.0 test /home/rajendra/Desktop/testproject
 > mocha
-  Project Descript
+  Project Description
     1-Test Suite Description
       ✓ 1-testcase description
       ✓ 2-testcase description
