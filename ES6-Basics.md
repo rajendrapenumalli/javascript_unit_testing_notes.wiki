@@ -37,7 +37,18 @@ console.log(constnat);
 ```
 
 #### 2. Arrow Functions
+* These functions two major benefits:
+  *  Very clean concise syntax
+  *  More intuitive scoping and this binding.
 
+##### Arrow Function Syntax
+* The core structure looks like this:
+* A list of arguments within parenthesis, followed by a 'fat arrow' (=>), followed by a function body.
+```
+(argument1, argument2, ... argumentN) => {
+  // function body
+}
+```
 ###### ES5 Sample function to convert into ES6 
 ```
 function calcSquare(n) {
