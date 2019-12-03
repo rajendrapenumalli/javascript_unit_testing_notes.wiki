@@ -37,6 +37,7 @@ console.log(constnat);
 ```
 
 #### 2. Arrow Functions
+![Arrowfunction](https://github.com/rajendrapenumalli/javascript_unit_testing_notes/blob/master/arrowfunction.png)
 * These functions two major benefits:
   *  Very clean concise syntax
   *  More intuitive scoping and this binding.
