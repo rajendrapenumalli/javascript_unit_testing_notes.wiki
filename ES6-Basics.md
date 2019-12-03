@@ -41,13 +41,17 @@ console.log(constnat);
   *  Very clean concise syntax
   *  More intuitive scoping and this binding.
 
-##### Arrow Function Syntax
+##### Arrow Function Basic Syntax
 * The core structure looks like this:
 * A list of arguments within parenthesis, followed by a 'fat arrow' (=>), followed by a function body.
 ```
 (argument1, argument2, ... argumentN) => {
   // function body
 }
+```
+##### Arrow Function Advanced Syntax
+```
+(name, description) => {name: name, description: description};
 ```
 ###### ES5 Sample function to convert into ES6 
 ```
@@ -91,3 +95,4 @@ function calcSquare(n) {
 
 #### References:
 1. https://medium.com/better-programming/learning-javascript-arrow-functions-36cce13351c2
+2. https://zendev.com/2018/10/01/javascript-arrow-functions-how-why-when.html
