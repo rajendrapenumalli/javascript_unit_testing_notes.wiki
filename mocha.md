@@ -65,6 +65,7 @@ rajendra@1234:~/Desktop/testproject/test$ npm test
 ```
 
 ### Cheatsheets
+* https://javascript.info/
 * https://htmlcheatsheet.com/js/
 * https://gist.github.com/yoavniran/1e3b0162e1545055429e#mocha
 * https://devhints.io/chai
