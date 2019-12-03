@@ -1,12 +1,71 @@
 ### mocha
 * Mocha is a feature-rich JavaScript test framework running on Node.js
 
-#### Install mocha
+#### Create project from scratch and Install mocha and chai 
 ```
-npm install -g mocha
+mkdir testproject
+cd testproject
+mkdir test
+cd test
+touch module.test.js
+npm init
+npm install mocha
+npm install chai
+```
+### Edit and add following content to  module.test.js file
+```
+var assert = require('assert');
+describe('Project Descript',function(){
+describe("1-Test Suite Description",function(){
+    it('1-testcase description',function(){
+        assert.equal(1,1);        
+    })
 
+    it('2-testcase description',function(){
+        assert.equal(1,1);        
+    })
+
+
+    it('3-testcase description',function(){
+        assert.equal(1,1);        
+    })
+
+
+    it('4-testcase description',function(){
+        assert.equal(1,1);        
+    })
+
+});
+
+});
 ```
+### Run test using following command
+```
+npm test
+```
+### Sample output will be like below
+```
+rajendra@1234:~/Desktop/testproject/test$ npm test
+
+> testproject@1.0.0 test /home/rajendra/Desktop/testproject
+> mocha
+  Project Descript
+    1-Test Suite Description
+      ✓ 1-testcase description
+      ✓ 2-testcase description
+      ✓ 3-testcase description
+      ✓ 4-testcase description
+  4 passing (6ms)
+```
+
+### To read documentation about module use following commands
+```
+* npm home mocha
+* npm home chai
+```
+
 ### Cheatsheet
+* https://htmlcheatsheet.com/js/
 * https://gist.github.com/yoavniran/1e3b0162e1545055429e#mocha
 * https://devhints.io/chai
 * https://devhints.io/mocha
