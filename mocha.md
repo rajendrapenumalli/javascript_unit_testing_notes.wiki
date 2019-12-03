@@ -73,6 +73,9 @@ describe("1-Test Suite Description",() =>{
 ### Run test using following command
 ```
 npm test
+
+or
+npm test -- --grep "<filter string that match testcase>"
 ```
 ### Sample output will be like below
 ```
