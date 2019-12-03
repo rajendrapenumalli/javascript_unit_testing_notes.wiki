@@ -1,8 +1,19 @@
 ### ES6 Basics
+1. Primitive Types
 1. var,const,let keywords and Variable scopes
-2. Arrow functions
-3. Promises
+1. Arrow functions
+1. Promises
 
+
+#### 1. Primitive Types
+* Node.js includes following primitive types:
+  * String
+  * Number
+  * Boolean
+  * Undefined
+  * Null
+  * RegExp
+* Everything else is an object in Node.js.
 #### Scopes in Java Script
     1. Global
     2. Function
