@@ -98,8 +98,16 @@ function calcSquare(n) {
 ***
 
 
-3. Promises
+### 3. Promises
 * The Promise object represents the eventual completion (or failure) of an asynchronous operation, and its resulting value.
+* In JavaScript a promise is an object which gives out a value sometime in the future. 
+* It may return a successful output or give us the error result, but it won’t stop the execution of the program midway.
+* Promises contain three states:
+  * Fulfilled
+  * Rejected
+  * Pending
+
+
 * **syntax**
   ```
   new Promise(executor);
