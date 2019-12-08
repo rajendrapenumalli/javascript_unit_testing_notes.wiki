@@ -107,3 +107,4 @@ rajendra@1234:~/Desktop/testproject/test$ npm test
 
 ### References
 * mocking-api-requests-with-jest: https://medium.com/@lucaspenzeymoog/mocking-api-requests-with-jest-452ca2a8c7d7​
+* https://codeburst.io/how-to-test-javascript-with-mocha-the-basics-80132324752e
