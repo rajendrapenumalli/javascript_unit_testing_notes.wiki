@@ -120,6 +120,9 @@ If you are requesting something from a program(promise), it stays in the pending
 ```
 var promise = new Promise(function(resolve, reject) { 
 	resolve('This is just a statement in resolve'); 
+       //or
+       // reject('This is just a statement in reject'); 
+
 }) 
 
 promise 
@@ -132,10 +135,15 @@ promise
 
 //OUTPUT
 This is just a statement in resolve
+or 
+This is just a statement in reject
 ```
 * In this code, we pass on a promise which takes two parameters, resolve and reject. It can have any name, but this examples helps us to better understand.
 * In this example, let’s say the promise is resolved — the work it is supposed to do is complete — and we are passing it on using the resolve() method.
 * Since the function is already resolved, it won’t throw any error. Instead, it will execute the success function, printing the message in the first .then() method.
+
+![eventloop_promise](https://github.com/rajendrapenumalli/javascript_unit_testing_notes/blob/master/eventloop_promise.png)
+
 #### References:
 1. https://medium.com/better-programming/learning-javascript-arrow-functions-36cce13351c2
 2. https://zendev.com/2018/10/01/javascript-arrow-functions-how-why-when.html
