@@ -107,12 +107,35 @@ function calcSquare(n) {
   * Rejected
   * Pending
 
-
+![promise_states](https://github.com/rajendrapenumalli/javascript_unit_testing_notes/blob/master/promise_states.png)
 * **syntax**
   ```
   new Promise(executor);
   ```
+#### How promises work
+* A promise is an object which is able to return itself synchronously from an asynchronous function.
+If you are requesting something from a program(promise), it stays in the pending state until the time it is over/complete.
+* Once the conditions are fulfilled, then the promise is resolved, resolve(), or rejected, reject(). Once a promise settles, it cannot resettle.
+##### Take a look at this code snippet:
+```
+var promise = new Promise(function(resolve, reject) { 
+	resolve('This is just a statement in resolve'); 
+}) 
 
+promise 
+	.then(function(successMessage) { 
+	//Success Handler invoked since promises sends a resolve 
+		console.log(successMessage); // This will print
+	}, function(errorMessage) { 
+		console.log(errorMessage); //This won't execute
+	}) 
+
+//OUTPUT
+This is just a statement in resolve
+```
+* In this code, we pass on a promise which takes two parameters, resolve and reject. It can have any name, but this examples helps us to better understand.
+* In this example, let’s say the promise is resolved — the work it is supposed to do is complete — and we are passing it on using the resolve() method.
+* Since the function is already resolved, it won’t throw any error. Instead, it will execute the success function, printing the message in the first .then() method.
 #### References:
 1. https://medium.com/better-programming/learning-javascript-arrow-functions-36cce13351c2
 2. https://zendev.com/2018/10/01/javascript-arrow-functions-how-why-when.html
