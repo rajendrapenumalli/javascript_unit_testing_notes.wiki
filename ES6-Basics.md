@@ -144,6 +144,45 @@ This is just a statement in reject
 
 ![eventloop_promise](https://github.com/rajendrapenumalli/javascript_unit_testing_notes/blob/master/eventloop_promise.png)
 
+#### Difference Between Callbacks and Promises
+* A key difference between the two is when using the callback approach, we’d normally just pass a callback into a function that would then get called upon completion in order to get the result of something. 
+* In promises, however, you attach callbacks on the returned promise object.
+
+##### Callbacks:
+```
+function getMoneyBack(money, callback) {
+  if (typeof money !== 'number') {
+    callback(null, new Error('money is not a number'))
+  } else {
+    callback(money)
+  }
+}
+
+const money = getMoneyBack(1200)
+console.log(money)
+```
+
+##### Promises:
+
+````
+function getMoneyBack(money) {
+  return new Promise((resolve, reject) => {
+    if (typeof money !== 'number') {
+      reject(new Error('money is not a number'))
+    } else {
+      resolve(money)
+    }
+  })
+}
+
+getMoneyBack(1200).then((money) => {
+  console.log(money)
+})
+```
+
+
+
 #### References:
 1. https://medium.com/better-programming/learning-javascript-arrow-functions-36cce13351c2
 2. https://zendev.com/2018/10/01/javascript-arrow-functions-how-why-when.html
+3. https://medium.com/better-programming/callbacks-vs-promises-in-javascript-1f074e93a3b5
