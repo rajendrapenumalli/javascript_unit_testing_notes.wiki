@@ -101,17 +101,24 @@ npm test -- --grep "<filter string that match testcase>"
 ```
 ### Sample output will be like below
 ```
-rajendra@1234:~/Desktop/testproject/test$ npm test
+rajendra@1234:~/Documents/javapractice/jestpractice/test$ npm test 
 
-> testproject@1.0.0 test /home/rajendra/Desktop/testproject
-> mocha
-  Project Description
+> jestpractice@1.0.0 test /home/rajendra/Documents/javapractice/jestpractice
+> jest
+
+ PASS  test/module.test.js
+  Project Descript
     1-Test Suite Description
-      ✓ 1-testcase description
+      ✓ 1-testcase description (1ms)
       ✓ 2-testcase description
       ✓ 3-testcase description
       ✓ 4-testcase description
-  4 passing (6ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       4 passed, 4 total
+Snapshots:   0 total
+Time:        0.768s, estimated 1s
+Ran all test suites.
 ```
 
 ### To read documentation about module use following commands
