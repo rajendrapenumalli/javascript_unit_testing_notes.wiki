@@ -120,13 +120,15 @@ Snapshots:   0 total
 Time:        0.768s, estimated 1s
 Ran all test suites.
 ```
+### Jest With Test Coverage Report
+![jest_builtin_code_coverage_measurement.png](https://github.com/rajendrapenumalli/javascript_unit_testing_notes/blob/master/jest_builtin_code_coverage_measurement.png)
 
 ### To read documentation about module use following commands
 ```
 * npm home jest
 * npm home chai
 ```
-### Jest With Test Coverage Report
+
 
 
 
