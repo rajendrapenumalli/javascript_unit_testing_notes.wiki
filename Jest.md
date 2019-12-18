@@ -9,9 +9,29 @@ mkdir test
 cd test
 touch module.test.js
 npm init
-npm install jest
-npm install chai
+npm install jest --save
+npm install chai --save
 ```
+### package.json contents looks like below:
+```
+{
+  "name": "jestpractice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "^4.2.0",
+    "jest": "^24.9.0"
+  }
+}
+
+```
+
 ### Edit and add following content to  module.test.js file
 ##### Using normal testsuite/testcase function 
 ```
