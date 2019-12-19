@@ -138,10 +138,6 @@ Ran all test suites.
 * https://devhints.io/jest
 
 ### References
+* https://jestjs.io/docs/en/cli#--reporters
 * mocking-api-requests-with-jest: https://medium.com/@lucaspenzeymoog/mocking-api-requests-with-jest-452ca2a8c7d7​
-* https://codeburst.io/how-to-test-javascript-with-mocha-the-basics-80132324752e
-
-
-### References:
-1. 3 Things I learned from Testing in JavaScript” by Moon https://link.medium.com/AP45hlLsz1
-2. Testing React Components with Jest and Enzyme- In Depth:  https://blog.bitsrc.io/how-to-test-react-components-with-jest-and-enzyme-in-depth-145fcd06b90
+* Testing React Components with Jest and Enzyme- In Depth:  https://blog.bitsrc.io/how-to-test-react-components-with-jest-and-enzyme-in-depth-145fcd06b90
