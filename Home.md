@@ -128,3 +128,4 @@ $ npm install chai
 8. https://blog.jpalardy.com/posts/mocha-and-istanbul-in-5-minute/
 9. When should-i-be-writing-snapshot-tests https://medium.com/javascript-in-plain-english/should-i-be-writing-snapshot-tests-47da13a62085
 10. https://medium.com/javascript-scene/unit-testing-react-components-aeda9a44aae2
+11. https://www.javaspringhibernate.com/javascript-training
