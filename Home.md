@@ -66,6 +66,12 @@ $ npm install chai
 7. Static Rendering
 8. DOM
 8. VDOM
+8. Specifications
+8. Knobs
+8. Stories
+8. Facker
+8. Browser Compatibility
+8. Utilities,Configs Seperation
 9. Visual Unit Test for React : refer: https://dzone.com/articles/building-a-visual-unit-test-for-react
 10. ES5
 11. ES6
